@@ -1,4 +1,5 @@
 # Realtime Data Streaming | End-to-End Data Engineering Project
+Project under the guidance of CodeWithYu
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -49,15 +50,27 @@ The project is designed with the following components:
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/airscholar/e2e-data-engineering.git
+    git clone https://github.com/HiTranh2504/streaming-data-realtime.git
     ```
 
 2. Navigate to the project directory:
     ```bash
     cd e2e-data-engineering
     ```
+3. Check line endings (Windows vs Linux/Mac)
+   
+   `Windows`: Git defaults to LF ↔ CRLF conversion, which can cause problems with .sh files.
+   Before running, be sure to change to LF:
+    ```bash
+    git config core.autocrlf input
+    ```
+    or
+   ```bash
+    dos2unix script/entrypoint.sh
+    ```
+   `MacOS/Linux`: No need to adjust anything, default is LF.
 
-3. Run Docker Compose to spin up the services:
+5. Run Docker Compose to spin up the services:
     ```bash
     docker-compose up
     ```
